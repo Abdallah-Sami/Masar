@@ -1,0 +1,13 @@
+{
+ "source": "workable",
+ "run": "20261129T102900Z",
+ "started_at": "2026-11-29T10:29:00Z",
+ "finished_at": "2026-11-29T10:33:19Z",
+ "status": "ok",
+ "listings_seen": 3208,
+ "discovered_new": 16,
+ "scraped": 16,
+ "failed": 0,
+ "gone": 0,
+ "checkpoint_size": 4702
+}

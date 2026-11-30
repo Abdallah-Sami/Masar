@@ -1,0 +1,13 @@
+{
+ "source": "tanqeeb",
+ "run": "20261129T102628Z",
+ "started_at": "2026-11-29T10:26:28Z",
+ "finished_at": "2026-11-29T10:28:38Z",
+ "status": "no_listings",
+ "listings_seen": 0,
+ "discovered_new": 0,
+ "scraped": 0,
+ "failed": 0,
+ "gone": 0,
+ "checkpoint_size": 4497
+}

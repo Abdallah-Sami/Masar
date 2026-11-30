@@ -1,0 +1,13 @@
+{
+ "source": "sabbar",
+ "run": "20261129T102838Z",
+ "started_at": "2026-11-29T10:28:38Z",
+ "finished_at": "2026-11-29T10:29:00Z",
+ "status": "ok",
+ "listings_seen": 15614,
+ "discovered_new": 26,
+ "scraped": 26,
+ "failed": 0,
+ "gone": 0,
+ "checkpoint_size": 47303
+}

@@ -1,0 +1,206 @@
+{
+ "run": "20261129T105444Z",
+ "started_at": "2026-11-29T10:54:44Z",
+ "bronze": {
+  "files_loaded": 2,
+  "files_skipped": 0,
+  "rows_loaded": 42,
+  "bronze_rows": 73621,
+  "archives_pruned": 0
+ },
+ "silver": {
+  "silver_rows": 67885,
+  "primary_rows": 64618,
+  "active_rows": 20107,
+  "rejected_rows": 0,
+  "rejected_by_reason": {},
+  "ai_skills_jobs": 46306
+ },
+ "gold": {
+  "dim_source": 5,
+  "dim_company": 10479,
+  "dim_location": 196,
+  "dim_job": 30118,
+  "dim_field": 23,
+  "dim_skill": 23262,
+  "dim_date": 1951,
+  "fact_job_posting": 67885,
+  "bridge_job_posting_skill": 384844
+ },
+ "checks": [
+  {
+   "check": "silver job_id unique",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "silver required fields present",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "every duplicate has a primary",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "fact rows = silver rows",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "dim_source key unique",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "dim_company key unique",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "dim_location key unique",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "dim_job key unique",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "dim_skill key unique",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "dim_date key unique",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "fact -> dim_source keys valid",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "fact -> dim_company keys valid",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "fact -> dim_location keys valid",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "fact -> dim_job keys valid",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "fact -> dim_date keys valid",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "bridge -> fact valid",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "bridge -> skill valid",
+   "value": 0,
+   "expected": 0,
+   "passed": true
+  },
+  {
+   "check": "jobs to export",
+   "value": 64618,
+   "expected": ">= 1",
+   "passed": true
+  }
+ ],
+ "export": {
+  "exported_jobs": 20107,
+  "detail_files": 256,
+  "closed_hidden": 44511,
+  "fields": 23,
+  "title_profiles": 489,
+  "site_dir": "/home/runner/work/Masar/Masar/site"
+ },
+ "scrapers": [
+  {
+   "source": "sabbar",
+   "run": "20261129T102838Z",
+   "started_at": "2026-11-29T10:28:38Z",
+   "finished_at": "2026-11-29T10:29:00Z",
+   "status": "ok",
+   "listings_seen": 15614,
+   "discovered_new": 26,
+   "scraped": 26,
+   "failed": 0,
+   "gone": 0,
+   "checkpoint_size": 47303
+  },
+  {
+   "source": "tanqeeb",
+   "run": "20261129T102628Z",
+   "started_at": "2026-11-29T10:26:28Z",
+   "finished_at": "2026-11-29T10:28:38Z",
+   "status": "no_listings",
+   "listings_seen": 0,
+   "discovered_new": 0,
+   "scraped": 0,
+   "failed": 0,
+   "gone": 0,
+   "checkpoint_size": 4497
+  },
+  {
+   "source": "workable",
+   "run": "20261129T102900Z",
+   "started_at": "2026-11-29T10:29:00Z",
+   "finished_at": "2026-11-29T10:33:19Z",
+   "status": "ok",
+   "listings_seen": 3208,
+   "discovered_new": 16,
+   "scraped": 16,
+   "failed": 0,
+   "gone": 0,
+   "checkpoint_size": 4702
+  },
+  {
+   "source": "companies",
+   "run": "20261129T103319Z",
+   "started_at": "2026-11-29T10:33:19Z",
+   "finished_at": "2026-11-29T10:33:23Z",
+   "status": "ok",
+   "listings_seen": 15,
+   "discovered_new": 0,
+   "scraped": 0,
+   "failed": 0,
+   "gone": 0,
+   "checkpoint_size": 38
+  }
+ ],
+ "unhealthy_sources": [
+  "tanqeeb"
+ ],
+ "finished_at": "2026-11-29T11:05:23Z"
+}
